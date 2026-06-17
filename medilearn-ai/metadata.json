@@ -1,0 +1,6 @@
+{
+  "name": "MediLearn AI",
+  "description": "An adaptive health literacy tutor that explains medical diagnoses, prescriptions, and lab reports in plain language tailored to the patient's educational level.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
